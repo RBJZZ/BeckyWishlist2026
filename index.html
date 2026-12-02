@@ -158,6 +158,24 @@
     .card.feat .body{border-left:0; border-top:2px dashed #e3ddd2; margin:0 10px; padding:8px}
   }
 
+
+  /* Plan B: tarjeta de regalo */
+  #planb{margin-bottom:60px}
+  .giftcard{position:relative; max-width:760px; margin:0 auto; text-align:center; color:#fff; rotate:-1deg;
+    padding:54px 40px 46px; border-radius:18px; overflow:hidden;
+    background:
+      radial-gradient(circle at 15% 20%, rgba(255,255,255,.14) 0 8%, transparent 9%),
+      radial-gradient(circle at 85% 80%, rgba(255,255,255,.1) 0 10%, transparent 11%),
+      linear-gradient(135deg, #1f8a3b, #0f5a23);
+    box-shadow:0 22px 40px -10px rgba(10,60,25,.55), inset 0 0 0 4px rgba(255,255,255,.25)}
+  .gc-bow{position:absolute; top:10px; right:22px; font-size:3rem; rotate:12deg; filter:drop-shadow(0 3px 3px rgba(0,0,0,.3))}
+  .gc-kicker{margin:0 0 6px; font-family:'Caveat',cursive; font-size:1.8rem; color:var(--gold); line-height:1}
+  .giftcard h2{margin:0 0 14px; font-family:'Londrina Solid',cursive; font-weight:900; font-size:clamp(2.2rem,5.5vw,3.4rem); line-height:1}
+  .gc-text{margin:0 auto 26px; max-width:44ch; font-size:clamp(1.15rem,2vw,1.4rem); line-height:1.5}
+  .gc-text b{color:#fff3b8}
+  .gc-text span{font-family:'Caveat',cursive; font-size:1.4em; color:var(--gold)}
+  .gc-btn{display:inline-block; padding:.7em 1.6em; background:var(--red)}
+
   footer{text-align:center; padding:30px 20px 80px; font-family:'Lilita One'; font-size:1.5rem; position:relative; z-index:2}
   footer small{display:block; font-family:'Barlow'; font-size:.9rem; color:#666; margin-top:6px}
 
@@ -253,6 +271,16 @@
       <h3 class="sub more">Más ideas</h3>
     </div>
     <div class="grid" id="grid-chilling"></div>
+  </section>
+  <section id="planb">
+    <div class="giftcard">
+      <div class="gc-bow" aria-hidden="true">🎀</div>
+      <p class="gc-kicker">plan b</p>
+      <h2>¿Y si de plano no saben qué?</h2>
+      <p class="gc-text">Una <b>tarjeta de regalo de Amazon</b> también me hace muy feliz 🎁<br>
+        Yo me encargo de elegir alguno de los de arriba. <span>ajsj</span></p>
+      <a class="buy gc-btn" href="https://www.amazon.com.mx/s?k=tarjeta+de+regalo" target="_blank" rel="noopener noreferrer">Ver tarjetas de regalo →</a>
+    </div>
   </section>
 </main>
 
